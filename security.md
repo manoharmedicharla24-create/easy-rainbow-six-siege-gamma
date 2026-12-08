@@ -183,7 +183,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Rainbow Six Siege · Updated 2026-12-06 · Shared under the MIT License*
+*Rainbow Six Siege · Updated 2026-12-08 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-06*
+*Last updated: 2026-12-08*

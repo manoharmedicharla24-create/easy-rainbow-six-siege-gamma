@@ -183,4 +183,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Rainbow Six Siege · Updated 2026-12-20 · Shared under the MIT License*
+*Rainbow Six Siege · Updated 2026-12-21 · Shared under the MIT License*
